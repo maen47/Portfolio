@@ -15,7 +15,6 @@ function App() {
       <Portfolio />
       <Number />
       <Footer />
-      <h1 style={{ textAlign: 'center', marginTop: '40px' }}>Hello React + Vite + Bun 🚀</h1>
     </>
   )
 }
