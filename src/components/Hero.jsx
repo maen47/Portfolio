@@ -1,24 +1,19 @@
-import Tilt from 'react-parallax-tilt'
-import { TypeAnimation } from 'react-type-animation'
-
 export default function Hero(){
   return (
-    <section id="hero" style={{minHeight:'70vh',display:'grid',placeItems:'center',padding:'48px 20px',background:'#0b1220',color:'#e2e8f0'}}>
-      <div style={{display:'grid',gap:18,maxWidth:900}}>
-        <h1 style={{fontSize:38,lineHeight:1.2}}>Hi 👋 I'm <b>Maen47</b></h1>
-        <TypeAnimation
-          sequence={['Backend Developer',2000,'API & Database',2000,'NodeJS • C# • PHP',2000]}
-          speed={50}
-          repeat={Infinity}
-          style={{fontSize:18,opacity:.9}}
-        />
-        <Tilt glareEnable glareBorderRadius="16px">
-          <img
-            src="https://plus.unsplash.com/premium_photo-1759810626267-28e9606be7f5?q=80&w=1168&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
-            alt="hero"
-            style={{width:'100%',maxHeight:360,objectFit:'cover',borderRadius:16}}
-          />
-        </Tilt>
+    <section className="hero">
+      <div className="container grid">
+        <div>
+          <h1 className="title">Hi, its' me<br/><b>Aphirak</b><br/>I'm a Web Developer</h1>
+          <p className="subtitle">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga fugiat commodi quas cupiditate…</p>
+          <div className="social">
+            <a href="#"><span className="i">in</span></a>
+            <a href="#"><span className="i">f</span></a>
+            <a href="#"><span className="i">gh</span></a>
+          </div>
+        </div>
+        <div className="photo-wrap">
+          <img className="photo" src="https://scontent.fbkk34-2.fna.fbcdn.net/v/t39.30808-1/480271837_2039000856602191_3862147526597298412_n.jpg?stp=dst-jpg_s200x200_tt6&_nc_cat=111&ccb=1-7&_nc_sid=1d2534&_nc_eui2=AeGeUNGSffxLETyQfUXcTRXPNFetyexuXTs0V63J7G5dO9qtPKRVQwrNlRtp5rRhL_Jv8HX8Dae85HSlj_aYJ047&_nc_ohc=tSISnIj-9tMQ7kNvwEMYWNJ&_nc_oc=AdnP_Yi0VfJeSYdsFK15sKpNj9ErPM6kY_g4bpvUTuolxEXKeAPtozB6N8Q5-8fSRJA&_nc_zt=24&_nc_ht=scontent.fbkk34-2.fna&_nc_gid=pW1-YDuA6GNXRaOy5W678w&oh=00_AfeNw6UhsywC2eIavN2Uo_Zjhac7WxAtygbSrt0aCUxSYA&oe=68EE67B0" alt="profile" />
+        </div>
       </div>
     </section>
   )
