@@ -1,6 +1,6 @@
 export default function Skills(){
   return (
-    <section id="skills" className="skills">
+    <section id="skills" className="skills ">
       <div className="container">
         <div className="heading">My Skill set</div>
         <div className="row">

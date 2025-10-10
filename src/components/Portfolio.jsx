@@ -1,7 +1,7 @@
 const cards=[ /* ...ภาพโปรเจ็กต์ของคุณ... */ ]
 export default function Portfolio(){
   return (
-    <section id="work" className="container">
+    <section id="work" className="container ">
       <h2 className="section-title">Portfolio</h2>
       <div className="grid">
         {cards.map((c,i)=>(

@@ -1,14 +1,30 @@
-export default function Hero(){
+import { FaInstagram, FaFacebookF, FaGithub } from "react-icons/fa";
+
+export default function Hero() {
   return (
     <section className="hero">
       <div className="container grid">
         <div>
-          <h1 className="title">Hi, its' me<br/><b>Aphirak</b><br/>I'm a Web Developer</h1>
-          <p className="subtitle">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga fugiat commodi quas cupiditate…</p>
+          <h1 className="title">
+            Hi, its' me <br />
+            <b>Aphirak</b> <br />
+            I'm a Web Developer
+          </h1>
+          <p className="subtitle">
+            Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga
+            fugiat commodi quas cupiditate...
+          </p>
+
           <div className="social">
-            <a href="https://www.instagram.com/mxncx_14/"><span className="i">in</span></a>
-            <a href="https://web.facebook.com/aphirak.setthasing"><span className="i">f</span></a>
-            <a href="https://github.com/maen47"><span className="i">gh</span></a>
+            <a href="https://www.instagram.com/mxncx_14/" target="_blank" rel="noreferrer">
+              <FaInstagram />
+            </a>
+            <a href="https://web.facebook.com/aphirak.setthasing" target="_blank" rel="noreferrer">
+              <FaFacebookF />
+            </a>
+            <a href="https://github.com/maen47" target="_blank" rel="noreferrer">
+              <FaGithub />
+            </a>
           </div>
         </div>
         <div className="photo-wrap">
@@ -16,5 +32,6 @@ export default function Hero(){
         </div>
       </div>
     </section>
-  )
+  );
 }
+

@@ -1,3 +1,3 @@
 export default function Footer(){
-  return <footer className="footer">© {new Date().getFullYear()} Maen47</footer>
+  return <footer className="footer ">© {new Date().getFullYear()} Maen47</footer>
 }
