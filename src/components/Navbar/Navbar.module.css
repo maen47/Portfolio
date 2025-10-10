@@ -1,10 +1,32 @@
-.nav{
-  position:sticky; top:0; z-index:10;
-  display:flex; justify-content:space-between; align-items:center;
-  padding:14px 20px; background:#0f172a; color:#fff;
-  box-shadow:0 2px 8px rgba(0,0,0,.15);
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 20px;
+  background: #2861e7;
+  color: #fff;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
 }
-.brand{ font-weight:700; letter-spacing:.5px; }
-nav{ display:flex; gap:16px; }
-nav a{ color:#e2e8f0; text-decoration:none; font-size:14px; }
-nav a:hover{ color:#38bdf8; }
+
+.brand {
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+nav {
+  display: flex;
+  gap: 16px;
+}
+
+nav a {
+  color: #e2e8f0;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
