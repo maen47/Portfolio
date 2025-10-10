@@ -6,9 +6,9 @@ export default function Hero(){
           <h1 className="title">Hi, its' me<br/><b>Aphirak</b><br/>I'm a Web Developer</h1>
           <p className="subtitle">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Fuga fugiat commodi quas cupiditate…</p>
           <div className="social">
-            <a href="#"><span className="i">in</span></a>
-            <a href="#"><span className="i">f</span></a>
-            <a href="#"><span className="i">gh</span></a>
+            <a href="https://www.instagram.com/mxncx_14/"><span className="i">in</span></a>
+            <a href="https://web.facebook.com/aphirak.setthasing"><span className="i">f</span></a>
+            <a href="https://github.com/maen47"><span className="i">gh</span></a>
           </div>
         </div>
         <div className="photo-wrap">
